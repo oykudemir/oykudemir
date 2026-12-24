@@ -1,5 +1,5 @@
-## Hi, I'm Öykü! (˶ᵔ ᵕ ᵔ˶)ﾉ
-I'm currently pursuing an MSc in Artificial Intelligence at Queen Mary University of London. I studied Computer Engineering at Bilkent University and previously worked as a software engineer at Aselsan.
+## Hi! (˶ᵔ ᵕ ᵔ˶)ﾉ
+I'm Öykü, an MSc Artificial Intelligence student at Queen Mary University of London. I studied Computer Engineering at Bilkent University and previously worked as a software engineer at Aselsan.
 
 I'm interested in multimodal learning and representation learning, especially at the intersection of audio, vision and language.
 
