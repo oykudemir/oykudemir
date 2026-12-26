@@ -5,5 +5,5 @@ I'm interested in multimodal learning and representation learning, especially at
 
 **Let's connect!**
 
-<a href="https://linkedin.com/in/oyku-demir-25304a248"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn" height="32"></picture></a>
+<a href="https://www.linkedin.com/in/oykuudemirr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn" height="32"></picture></a>
 <a href="mailto:oykudmirr@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" alt="Email" height="32"></picture></a>
